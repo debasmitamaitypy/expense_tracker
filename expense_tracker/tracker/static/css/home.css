@@ -1,0 +1,55 @@
+.row1{
+    height: 400px;
+}
+.row2{
+    height: 200px;
+}
+.purple-btn{
+    background-color: rgb(174, 27, 145);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+.blue-btn{
+    background-color: rgb(183, 235, 232);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px; 
+}
+.footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 35px 20px 15px;
+    margin-top: 2px;
+}
+
+.footer h5 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin: 8px 0;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer hr {
+    border-color: #666;
+    margin: 25px 0 15px;
+}
