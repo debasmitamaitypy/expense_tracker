@@ -1,5 +1,6 @@
-from django.shortcuts import render, redirect
-from .models import Customer
+from django.shortcuts import redirect, render
+from.models import Customer
+
 
 
 def home(request):
@@ -22,7 +23,7 @@ def register(request):
                 }
             )
 
-        # নতুন customer database-এ save
+        
         Customer.objects.create(
             name=name,
             email=email
@@ -31,7 +32,6 @@ def register(request):
         return redirect("login")
 
     return render(request, "register.html")
-
-
+# syantika
 def login(request):
-    return render (request ,'login.html')
+  return render(request, "login.html")
